@@ -200,9 +200,3 @@ This project demonstrates how Scikit-learn's `ColumnTransformer` can simplify pr
 While manual preprocessing helps build an understanding of individual transformations, `ColumnTransformer` provides a more organized and reusable approach.
 
 Understanding this concept is an important step toward building clean, maintainable, and reliable Machine Learning pipelines.
-
----
-
-**Author:** [Mani Ratan](https://github.com/mani787060)
-
-**GitHub Repository:** [Column Transformer in Machine Learning](https://github.com/mani787060/Column-Transformer-in-Machine-Learning)
