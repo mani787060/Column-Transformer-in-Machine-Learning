@@ -1,10 +1,10 @@
-# 🧩 Column Transformer in Machine Learning
+# Column Transformer in Machine Learning
 
 A practical demonstration of **feature preprocessing with and without `ColumnTransformer`** using Scikit-learn.
 
 This project explains how to handle numerical and categorical features in a structured Machine Learning workflow. It compares manual preprocessing with Scikit-learn's `ColumnTransformer`, showing how multiple transformations can be organized and applied together.
 
-## 📌 Project Overview
+## Project Overview
 
 Real-world datasets often contain different types of features. Numerical columns may require scaling, while categorical columns need encoding before they can be used by many Machine Learning algorithms.
 
@@ -14,7 +14,7 @@ Scikit-learn's `ColumnTransformer` solves this problem by allowing different pre
 
 This project uses the `covid_toy.csv` dataset to demonstrate these concepts.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Understand why feature preprocessing is important in Machine Learning.
 - Learn how to preprocess numerical and categorical features.
@@ -23,7 +23,7 @@ This project uses the `covid_toy.csv` dataset to demonstrate these concepts.
 - Learn how to combine transformations using Scikit-learn.
 - Explore reusable preprocessing workflows using `Pipeline` and `make_column_transformer`.
 
-## 🛠️ Concepts and Techniques Covered
+## Concepts and Techniques Covered
 
 | Concept | Purpose |
 |---|---|
@@ -34,7 +34,7 @@ This project uses the `covid_toy.csv` dataset to demonstrate these concepts.
 | `make_column_transformer` | Creates a column transformer using a convenient function |
 | Feature preprocessing | Prepares raw features for Machine Learning |
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 Column-Transformer-in-Machine-Learning/
@@ -44,7 +44,7 @@ Column-Transformer-in-Machine-Learning/
 └── README.md
 ```
 
-## 📊 Dataset Information
+## Dataset Information
 
 **Dataset:** `covid_toy.csv`
 
